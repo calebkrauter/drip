@@ -117,7 +117,8 @@ body {
   height: 100dvh;
   display: flex;
   justify-content: center;
-
+  align-items: center;
+  flex-direction: column;
 }
 .nav {
   background-color: var(--nav-color);
@@ -284,7 +285,7 @@ body {
 .hero {
   background-color: var(--main-color);
   width: 100vw;
-  align-items: center;
+  align-items: flex-start;
   display: flex;
   flex-direction: row;
 }
@@ -298,6 +299,20 @@ body {
   animation: blur-hero-summary 2000ms ease-in-out both;
   z-index: 1;
   padding: 20px;
+}
+.headline {
+  color: antiquewhite;
+  font-size: 48px;
+  font-family: cursive;
+  z-index: 99;
+  position: relative;
+  margin-left: 10vw;
+}
+
+.hero-frame {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
 }
 
 @keyframes blur-hero-summary {
@@ -440,11 +455,6 @@ footer {
   .hero {
     margin-top: 20px;
     flex-direction: column;
-  }
-
-  .hero-summary {
-    margin-left: none;
-    margin-right: 10vw;
   }
 
   button {
