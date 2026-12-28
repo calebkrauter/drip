@@ -10,6 +10,7 @@ import { Nav } from './components/Nav';
 import { NavMobile } from './components/NavMobile';
 import { useEffect } from 'react';
 import Image from 'next/image';
+import { Button } from './components/Button';
 
 export default function Home() {
   useEffect(() => {
@@ -74,7 +75,30 @@ export default function Home() {
   }, []);
   return (
     <div className='screen'>
-      <Nav />
+      <Nav>
+        <Button name='CK' id='ck-home-button' />
+        <div className='nav-line-1'></div>
+        <div className='nav-button-container'>
+          <div className='nav-buttons'>
+            <Button
+              name='Introduction'
+              id='home-button'
+              targetId='home-button'
+            />
+            <Button
+              name='Experience'
+              id='experience-button'
+              targetId='experience'
+            />
+            <Button name='Projects' id='projects-button' targetId='projects' />
+            <Button
+              name='Education'
+              id='education-button'
+              targetId='education'
+            />
+          </div>
+        </div>
+      </Nav>
       <div className='background-image-frame'>
         <Image
           className='background-image'
